@@ -4,7 +4,8 @@ Personal writeups documenting my approach to TryHackMe and Hack The Box machines
 
 ## TryHackMe
 
-- [Brooklyn Nine Nine](tryhackme/brooklyn-nine-nine.md) — Linux · FTP · Steganography · GTFOBins (nano) privilege escalation
+- [Brooklyn Nine Nine](https://github.com/JuanPalaci/SecurityWriteups/tree/main/Brooklyn_99_Room) — Linux · FTP · Steganography · GTFOBins (nano) privilege escalation
+- [Pickle Rick](tryhackme/pickle-rick.md) — Web · robots.txt enumeration · Command injection · Filter bypass · sudo (ALL) NOPASSWD prives
 
 ## Hack The Box
 
